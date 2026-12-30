@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DYMO to PDF Converter — Convert .label to PDF Online Free, No Upload</title>
-    <meta name="description" content="Convert a DYMO .label file to PDF online free. No upload, no watermark, no account. PDF exports at the label true physical size, with real Code 128 and Code 39 barcodes." />
+    <title>DYMO to PDF — Convert .label to PDF Free, No Upload</title>
+    <meta name="description" content="Convert DYMO .label or .dymo to PDF free, no upload or watermark. Edit first, then export at true label size with real barcodes." />
     <meta name="keywords" content="DYMO to PDF, convert .label to PDF, DYMO label converter, label file to PDF, DesktopLabel to PDF, DYMO PDF export" />
     <meta name="google-site-verification" content="ELG6Lr2yjXF9ALbfWI4Xq1Wcn_wepf52YAMvDJoxb0Q" />
     <!-- Google Analytics -->
@@ -24,18 +24,19 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DYMO Label XML Viewer" />
-    <meta property="og:title" content="DYMO to PDF Converter — Convert .label to PDF Online Free, No Upload" />
-    <meta property="og:description" content="Convert a DYMO .label file to PDF online free. No upload, no watermark, no account. PDF exports at the label true physical size, with real Code 128 and Code 39 barcodes." />
+    <meta property="og:title" content="DYMO to PDF — Convert .label to PDF Free, No Upload" />
+    <meta property="og:description" content="Convert DYMO .label or .dymo to PDF free, no upload or watermark. Edit first, then export at true label size with real barcodes." />
     <meta property="og:url" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/dymo-to-pdf/" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:image" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="DYMO Label XML Viewer previewing a DYMO .label file with a real barcode in the browser" />
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/og-image.png" />
-    <meta name="twitter:title" content="DYMO to PDF Converter — Convert .label to PDF Online Free, No Upload" />
-    <meta name="twitter:description" content="Convert a DYMO .label file to PDF online free. No upload, no watermark, no account. PDF exports at the label true physical size, with real Code 128 and Code 39 barcodes." />
+    <meta name="twitter:title" content="DYMO to PDF — Convert .label to PDF Free, No Upload" />
+    <meta name="twitter:description" content="Convert DYMO .label or .dymo to PDF free, no upload or watermark. Edit first, then export at true label size with real barcodes." />
     <!-- Structured data -->
     <script type="application/ld+json">
     {
@@ -43,7 +44,7 @@
       "@type": "WebApplication",
       "name": "DYMO to PDF Converter",
       "url": "https://abdulrehmansqae.github.io/dymo-label-xml-viewer/dymo-to-pdf/",
-      "description": "Convert a DYMO .label file to PDF online free. No upload, no watermark, no account. PDF exports at the label true physical size, with real Code 128 and Code 39 barcodes.",
+      "description": "Convert DYMO .label or .dymo to PDF free, no upload or watermark. Edit first, then export at true label size with real barcodes.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Any (web browser)",
       "browserRequirements": "Requires a modern web browser with JavaScript enabled",
@@ -64,42 +65,66 @@
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is the DYMO to PDF conversion really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. No account, no watermark and no page limit. The conversion runs locally in your browser."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What size is the exported PDF?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The PDF page matches the label physical size in inches from the file geometry or stock table, so it can be used for a print test at 100 percent scale."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are my label files uploaded?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Parsing, barcode generation and PDF export all happen in your browser. Nothing is sent to a server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which DYMO files can I convert to PDF?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "DYMO Connect DesktopLabel files and legacy DYMO Label Software DieCutLabel and ContinuousLabel files."
-          }
-        }
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "How do I convert a DYMO label to PDF?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Upload or paste the .label or .dymo file, click Parse XML, check the preview, then click Export PDF. The PDF downloads at true label size."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I open a DYMO label file without DYMO software and save it as PDF?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. This page opens the file in your browser and exports a PDF anyone can view or print, with no DYMO software installed."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Is the DYMO to PDF conversion really free?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. No account, no watermark and no page limit. The conversion runs locally in your browser."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What size is the exported PDF?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "The PDF page matches the label physical size in inches from the file geometry or stock table, ready for a print test at 100 percent scale."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Are my label files uploaded to convert them?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. Parsing, barcode generation and PDF export all happen in your browser. Nothing is sent to a server."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I edit the label before converting to PDF?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Click any object to change text or barcode values and drag it, then export. Upload converters usually cannot edit first."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Which DYMO files can I convert to PDF?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "DYMO Connect .dymo and DesktopLabel files, and legacy DYMO Label Software .label files (DieCutLabel and ContinuousLabel)."
+                      }
+                }
+          ]
     }
     </script>
     <script type="application/ld+json">
