@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Open .label File Online — View DYMO Files Without DYMO Software</title>
-    <meta name="description" content="Open a .label file online without installing DYMO Connect. Free DYMO label viewer for DesktopLabel and legacy DieCutLabel files, private in-browser preview." />
+    <title>Open .label File Online Without DYMO Software</title>
+    <meta name="description" content="Open a DYMO .label or .dymo file online without DYMO Connect. Free private preview with real barcodes, no install or account." />
     <meta name="keywords" content="open .label file, .label file viewer, view DYMO file without software, open DYMO label online, DesktopLabel viewer" />
     <meta name="google-site-verification" content="ELG6Lr2yjXF9ALbfWI4Xq1Wcn_wepf52YAMvDJoxb0Q" />
     <!-- Google Analytics -->
@@ -24,18 +24,19 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DYMO Label XML Viewer" />
-    <meta property="og:title" content="Open .label File Online — View DYMO Files Without DYMO Software" />
-    <meta property="og:description" content="Open a .label file online without installing DYMO Connect. Free DYMO label viewer for DesktopLabel and legacy DieCutLabel files, private in-browser preview." />
+    <meta property="og:title" content="Open .label File Online Without DYMO Software" />
+    <meta property="og:description" content="Open a DYMO .label or .dymo file online without DYMO Connect. Free private preview with real barcodes, no install or account." />
     <meta property="og:url" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/open-label-file/" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:image" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="DYMO Label XML Viewer previewing a DYMO .label file with a real barcode in the browser" />
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/og-image.png" />
-    <meta name="twitter:title" content="Open .label File Online — View DYMO Files Without DYMO Software" />
-    <meta name="twitter:description" content="Open a .label file online without installing DYMO Connect. Free DYMO label viewer for DesktopLabel and legacy DieCutLabel files, private in-browser preview." />
+    <meta name="twitter:title" content="Open .label File Online Without DYMO Software" />
+    <meta name="twitter:description" content="Open a DYMO .label or .dymo file online without DYMO Connect. Free private preview with real barcodes, no install or account." />
     <!-- Structured data -->
     <script type="application/ld+json">
     {
@@ -43,7 +44,7 @@
       "@type": "WebApplication",
       "name": "Open .label File Online",
       "url": "https://abdulrehmansqae.github.io/dymo-label-xml-viewer/open-label-file/",
-      "description": "Open a .label file online without installing DYMO Connect. Free DYMO label viewer for DesktopLabel and legacy DieCutLabel files, private in-browser preview.",
+      "description": "Open a DYMO .label or .dymo file online without DYMO Connect. Free private preview with real barcodes, no install or account.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Any (web browser)",
       "browserRequirements": "Requires a modern web browser with JavaScript enabled",
@@ -64,42 +65,58 @@
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do I need DYMO Connect to open a .label file?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. This viewer parses DYMO Connect DesktopLabel XML and legacy DYMO Label Software files directly in your browser."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What if the file has elements the viewer cannot draw?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "They are listed in a warnings panel and shown as placeholders at their real position instead of failing silently."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is it safe to open label files with personal data?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Files are processed locally in your browser and never uploaded. Close the tab and the data is gone."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I open legacy DYMO Label Software files?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. DieCutLabel and ContinuousLabel files from DYMO Label Software v7 and v8 are supported."
-          }
-        }
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "How do I open a .label file?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Upload the file here or paste its XML, then click Parse XML. The label is redrawn in your browser at accurate proportions."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Do I need DYMO Connect to view a .label file?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. DYMO Connect .dymo files and legacy .label files parse directly in your browser, with no install."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What program opens .label files?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "DYMO Connect and the older DYMO Label Software open them on desktop. This free viewer opens them online without installing either."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What if the file has elements the viewer cannot draw?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "They are listed in the warnings panel and shown as placeholders at their real position instead of failing or being silently dropped."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Is it safe to open a label with personal data here?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. The file never leaves your browser. Close the tab and the data is gone."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Are legacy DYMO Label Software files supported?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. DieCutLabel and ContinuousLabel files from DYMO Label Software v7 and v8 are supported, with twips geometry converted to inches."
+                      }
+                }
+          ]
     }
     </script>
     <script type="application/ld+json">
