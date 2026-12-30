@@ -1,7 +1,15 @@
 # DYMO Label XML Viewer
 
-**Live demo:** https://abdulrehmansqae.github.io/dymo-label-xml-viewer/
-_(primary URL — live once the repo is pushed and GitHub Pages is enabled; see Deployment below)_
+**Live tool:** https://abdulrehmansqae.github.io/dymo-label-xml-viewer/
+
+Free DYMO tools, all running fully in your browser (no upload, no watermark, no account):
+
+- [DYMO Label Viewer](https://abdulrehmansqae.github.io/dymo-label-xml-viewer/) — view .label files online
+- [DYMO to PDF Converter](https://abdulrehmansqae.github.io/dymo-label-xml-viewer/dymo-to-pdf/) — convert .label to PDF at true label size
+- [DYMO to PNG Converter](https://abdulrehmansqae.github.io/dymo-label-xml-viewer/dymo-to-png/) — convert .label to a PNG image
+- [Open .label File](https://abdulrehmansqae.github.io/dymo-label-xml-viewer/open-label-file/) — open DYMO files without DYMO Connect
+- [DYMO Label Editor](https://abdulrehmansqae.github.io/dymo-label-xml-viewer/dymo-label-editor/) — edit text/barcodes, export PNG, PDF or XML
+- [Sample .label file](https://abdulrehmansqae.github.io/dymo-label-xml-viewer/sample.label) — download and try instantly
 **Mirror:** the app is also published on Muse — that link is a working backlink/mirror, but the
 GitHub Pages URL above is the canonical one for search engines.
 

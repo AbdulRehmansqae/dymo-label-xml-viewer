@@ -13,6 +13,17 @@ import react from '@vitejs/plugin-react';
 export default defineConfig(({ mode }) => ({
   base: mode === 'production' ? (process.env.VERCEL ? '/' : '/dymo-label-xml-viewer/') : '/',
   plugins: [react()],
+  build: {
+    rollupOptions: {
+      input: {
+        main: 'index.html',
+        dymoToPdf: 'dymo-to-pdf/index.html',
+        dymoToPng: 'dymo-to-png/index.html',
+        openLabelFile: 'open-label-file/index.html',
+        dymoLabelEditor: 'dymo-label-editor/index.html',
+      },
+    },
+  },
   server: {
     port: 5173,
     host: true,
