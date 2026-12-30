@@ -10,7 +10,60 @@ import type { LabelModel, LabelObjectModel } from './types';
 
 type ZoomMode = 'manual' | 'fit' | 'actual';
 
+type PageInfo = { slug: string; label: string; h1: string; intro: string; steps: string[]; faqs: [string, string][] };
+const PAGES: PageInfo[] = [
+  { slug: '', label: 'DYMO Label Viewer', h1: 'DYMO Label XML Viewer — view & edit DYMO .label files online, free',
+    intro: 'View, edit and export DYMO .label files in your browser. No DYMO Connect install, no account, no upload.',
+    steps: ['Upload or paste your .label XML, or load the built-in sample.', 'Click Parse XML to render the label.', 'Edit text or barcode values, drag objects to move them.', 'Export PNG, PDF at true size, or download the edited XML.'],
+    faqs: [['Is it free?', 'Yes, free with no account and no watermark.'], ['Is my file uploaded?', 'No, everything runs locally in your browser.']] },
+  { slug: 'dymo-to-pdf', label: 'DYMO to PDF', h1: 'Convert DYMO .label to PDF online — no upload, no watermark',
+    intro: 'Upload or paste a DYMO .label file, preview it at accurate proportions, then export a PDF at the label exact physical size. Everything runs in your browser, so label data is never uploaded and the PDF has no watermark.',
+    steps: ['Click Upload .label / .xml, paste the XML, or load the built-in sample.', 'Click Parse XML and check the preview, barcodes and label size.', 'Edit text or barcode values if needed.', 'Click Export PDF to download a PDF at true label size.'],
+    faqs: [['Is the DYMO to PDF conversion really free?', 'Yes. No account, no watermark and no page limit.'], ['What size is the exported PDF?', 'The PDF page matches the label physical size in inches, ready for a print test at 100 percent scale.'], ['Are my label files uploaded?', 'No. Parsing and PDF export happen in your browser.'], ['Which DYMO files convert to PDF?', 'DYMO Connect DesktopLabel and legacy DieCutLabel and ContinuousLabel files.']] },
+  { slug: 'dymo-to-png', label: 'DYMO to PNG', h1: 'Convert DYMO .label to PNG image online, free',
+    intro: 'Turn a DYMO .label file into a clean PNG image for documents, tickets, emails or records. Preview first, edit if needed, export in one click. No upload and no watermark.',
+    steps: ['Upload your .label or .xml file, paste the XML, or load the sample.', 'Click Parse XML and verify text, barcode and layout.', 'Adjust zoom or edit objects if needed.', 'Click Export PNG to download the label image.'],
+    faqs: [['Can I use the PNG in documents or email?', 'Yes, it is a standard image file you can attach or embed.'], ['Are barcodes in the PNG scannable?', 'Yes, barcodes are generated from the real data in your file.'], ['Is there a watermark?', 'No watermark, no account, no upload.'], ['Can I edit before exporting?', 'Yes, click any object to change text or barcode values.']] },
+  { slug: 'open-label-file', label: 'Open .label File', h1: 'Open a .label file without DYMO software',
+    intro: 'Someone sent you a .label file and you do not have DYMO Connect installed? Open it here. The label is parsed and redrawn in your browser at accurate proportions, with real barcodes, no install and no account.',
+    steps: ['Click Upload .label / .xml and choose the file, or paste its XML.', 'Click Parse XML to render the label preview.', 'Inspect text, barcodes, size and warnings.', 'Export PNG or PDF, or download the XML.'],
+    faqs: [['Do I need DYMO Connect?', 'No, DesktopLabel and legacy files parse directly in your browser.'], ['What about unsupported elements?', 'They are listed in warnings and shown as placeholders.'], ['Is it safe with personal data?', 'Files never leave your browser. Close the tab and data is gone.'], ['Legacy files supported?', 'Yes, DieCutLabel and ContinuousLabel from DYMO Label Software v7 and v8.']] },
+  { slug: 'dymo-label-editor', label: 'DYMO Label Editor', h1: 'Edit DYMO label XML online — export PNG, PDF or XML',
+    intro: 'Edit a DYMO label without DYMO Connect. Change text and barcode values, drag objects, fine-tune position and size in inches, then export PNG, a true-size PDF, or the edited XML.',
+    steps: ['Upload or paste your .label XML, or load the sample.', 'Click Parse XML, then click any object to select it.', 'Edit text or barcode value, drag to move, adjust size in inches.', 'Export PNG or PDF, or copy and download the edited XML.'],
+    faqs: [['Can I change the barcode value?', 'Yes, select the barcode and edit its data; it regenerates instantly.'], ['Can I download the edited file?', 'Yes, copy or download edited XML. Legacy files export as DesktopLabel XML.'], ['Does editing upload my file?', 'No, all editing is local in your browser.'], ['Precise positioning?', 'Drag objects or set position and size numerically in inches.']] },
+];
+function currentPage(): PageInfo {
+  const path = window.location.pathname;
+  return PAGES.find((p) => p.slug && path.includes('/' + p.slug)) ?? PAGES[0];
+}
+function PageFooter({ page }: { page: PageInfo }) {
+  const base = import.meta.env.BASE_URL;
+  const [linkCopied, setLinkCopied] = useState(false);
+  const share = async () => {
+    const url = window.location.href;
+    if (navigator.share) { try { await navigator.share({ title: document.title, url }); return; } catch { /* fall through */ } }
+    try { await navigator.clipboard.writeText(url); setLinkCopied(true); setTimeout(() => setLinkCopied(false), 2000); } catch { /* ignore */ }
+  };
+  return (
+    <nav className="page-links" aria-label="More DYMO tools">
+      <h2>More free DYMO tools</h2>
+      <ul>
+        {PAGES.filter((p) => p.slug !== page.slug).map((p) => (
+          <li key={p.slug || 'home'}><a href={base + (p.slug ? p.slug + '/' : '')}>{p.label}</a></li>
+        ))}
+      </ul>
+      <div className="page-actions">
+        <a className="action-btn" href={base + 'sample.label'} download="sample.label">Download sample .label file</a>
+        <button type="button" onClick={share}>{linkCopied ? 'Link copied' : 'Share this tool'}</button>
+      </div>
+    </nav>
+  );
+}
+
+
 export default function App() {
+  const page = currentPage();
   const [xml, setXml] = useState<string>(SAMPLE_XML);
   const [model, setModel] = useState<LabelModel | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -415,7 +468,13 @@ export default function App() {
 
       {/* ---------- About / SEO content (below the tool) ---------- */}
       <section className="seo-content" aria-label="About this tool">
-        <h1>DYMO Label XML Viewer — view &amp; edit DYMO .label files online, free</h1>
+        <h1>{page.h1}</h1>
+        <p>{page.intro}</p>
+        <h2>How it works</h2>
+        <ol>{page.steps.map((st) => <li key={st}>{st}</li>)}</ol>
+        <div className="faq-grid">
+          {page.faqs.map(([q, a]) => (<div key={q}><h3>{q}</h3><p>{a}</p></div>))}
+        </div>
         <h2>DYMO Label Viewer Online</h2>
         <p>
           The <strong>DYMO Label XML Viewer</strong> is a free browser tool for anyone who works with
@@ -495,6 +554,7 @@ export default function App() {
           </div>
         </div>
 
+        <PageFooter page={page} />
         <p className="disclaimer">
           This is an independent, unofficial tool. It is not affiliated with, endorsed by, or
           sponsored by DYMO or Newell Brands. DYMO, LabelWriter and DYMO Connect are trademarks of

@@ -151,3 +151,13 @@ h4 { margin: 12px 0 6px; font-size: 12px; text-transform: uppercase; letter-spac
   .xml-editor { min-height: 260px; }
   .compat-note { margin-left: 0; }
 }
+.page-links { margin-top: 30px; border-top: 1px solid var(--border); padding-top: 6px; }
+.page-links ul { display: flex; flex-wrap: wrap; gap: 10px 22px; list-style: none; padding: 0; margin: 0 0 16px; }
+.page-links a { color: #0b5cad; font-weight: 600; text-decoration: none; }
+.page-links a:hover { text-decoration: underline; }
+.page-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.page-actions .action-btn, .page-actions button {
+  display: inline-block; padding: 9px 16px; border: 1px solid #0b5cad; border-radius: 8px;
+  background: #0b5cad; color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: none;
+}
+.page-actions button { background: #fff; color: #0b5cad; }
