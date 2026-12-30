@@ -15,23 +15,23 @@ const PAGES: PageInfo[] = [
   { slug: '', label: 'DYMO Label Viewer', h1: 'DYMO Label XML Viewer — view & edit DYMO .label files online, free',
     intro: 'View, edit and export DYMO .label files in your browser. No DYMO Connect install, no account, no upload.',
     steps: ['Upload or paste your .label XML, or load the built-in sample.', 'Click Parse XML to render the label.', 'Edit text or barcode values, drag objects to move them.', 'Export PNG, PDF at true size, or download the edited XML.'],
-    faqs: [['Is it free?', 'Yes, free with no account and no watermark.'], ['Is my file uploaded?', 'No, everything runs locally in your browser.']] },
+    faqs: [["Can I open a DYMO .label file without DYMO software?", "Yes. Upload the .label or .dymo file, or paste its XML, and it is parsed and previewed in your browser. No DYMO Connect install and no account needed."], ["What is a .label file?", "A .label file is an XML label design saved by DYMO software. It describes the label size and the text, barcodes and positions on the label."], ["What is the difference between .label and .dymo files?", "Older DYMO Label Software saves .label files; DYMO Connect saves .dymo files. Both hold the same kind of XML label design, and this viewer opens both."], ["Which DYMO printers are these files for?", "LabelWriter 4xx and 5-series, LabelWriter Duo and Twin Turbo, LabelWriter Wireless, and LabelManager label makers."], ["Are the barcodes real and scannable?", "Yes. Barcodes are generated from the actual data in your file: Code 128, Code 39, EAN, UPC, ITF, Codabar, MSI and pharmacode."], ["Is my label data uploaded to a server?", "No. Everything runs locally in your browser, so names, dates or accession barcodes on labels are never uploaded."], ["Can I print the label from here?", "Export a PDF at the label exact physical size and print it as a test, or download the edited XML and open it in DYMO Connect for final printing."]] },
   { slug: 'dymo-to-pdf', label: 'DYMO to PDF', h1: 'Convert DYMO .label to PDF online — no upload, no watermark',
     intro: 'Upload or paste a DYMO .label file, preview it at accurate proportions, then export a PDF at the label exact physical size. Everything runs in your browser, so label data is never uploaded and the PDF has no watermark.',
     steps: ['Click Upload .label / .xml, paste the XML, or load the built-in sample.', 'Click Parse XML and check the preview, barcodes and label size.', 'Edit text or barcode values if needed.', 'Click Export PDF to download a PDF at true label size.'],
-    faqs: [['Is the DYMO to PDF conversion really free?', 'Yes. No account, no watermark and no page limit.'], ['What size is the exported PDF?', 'The PDF page matches the label physical size in inches, ready for a print test at 100 percent scale.'], ['Are my label files uploaded?', 'No. Parsing and PDF export happen in your browser.'], ['Which DYMO files convert to PDF?', 'DYMO Connect DesktopLabel and legacy DieCutLabel and ContinuousLabel files.']] },
+    faqs: [["How do I convert a DYMO label to PDF?", "Upload or paste the .label or .dymo file, click Parse XML, check the preview, then click Export PDF. The PDF downloads at true label size."], ["Can I open a DYMO label file without DYMO software and save it as PDF?", "Yes. This page opens the file in your browser and exports a PDF anyone can view or print, with no DYMO software installed."], ["Is the DYMO to PDF conversion really free?", "Yes. No account, no watermark and no page limit. The conversion runs locally in your browser."], ["What size is the exported PDF?", "The PDF page matches the label physical size in inches from the file geometry or stock table, ready for a print test at 100 percent scale."], ["Are my label files uploaded to convert them?", "No. Parsing, barcode generation and PDF export all happen in your browser. Nothing is sent to a server."], ["Can I edit the label before converting to PDF?", "Yes. Click any object to change text or barcode values and drag it, then export. Upload converters usually cannot edit first."], ["Which DYMO files can I convert to PDF?", "DYMO Connect .dymo and DesktopLabel files, and legacy DYMO Label Software .label files (DieCutLabel and ContinuousLabel)."]] },
   { slug: 'dymo-to-png', label: 'DYMO to PNG', h1: 'Convert DYMO .label to PNG image online, free',
     intro: 'Turn a DYMO .label file into a clean PNG image for documents, tickets, emails or records. Preview first, edit if needed, export in one click. No upload and no watermark.',
     steps: ['Upload your .label or .xml file, paste the XML, or load the sample.', 'Click Parse XML and verify text, barcode and layout.', 'Adjust zoom or edit objects if needed.', 'Click Export PNG to download the label image.'],
-    faqs: [['Can I use the PNG in documents or email?', 'Yes, it is a standard image file you can attach or embed.'], ['Are barcodes in the PNG scannable?', 'Yes, barcodes are generated from the real data in your file.'], ['Is there a watermark?', 'No watermark, no account, no upload.'], ['Can I edit before exporting?', 'Yes, click any object to change text or barcode values.']] },
+    faqs: [["How do I convert a DYMO label to a PNG image?", "Upload or paste the .label or .dymo file, click Parse XML, then click Export PNG to download the label as an image."], ["Can I use the PNG in documents or email?", "Yes. It is a standard PNG image you can attach, embed in a document, or send for approval."], ["Are barcodes in the PNG scannable?", "Yes. Barcodes are generated from the real data in your file, not drawn as decoration."], ["Is there a watermark on the PNG?", "No watermark, no account and no upload. The image is created locally in your browser."], ["Can I edit the label before exporting the PNG?", "Yes. Change text or barcode values, drag objects, then export the corrected label."], ["What label sizes are supported?", "The size comes from the file geometry or the DYMO stock table, so the PNG keeps the label true proportions."]] },
   { slug: 'open-label-file', label: 'Open .label File', h1: 'Open a .label file without DYMO software',
     intro: 'Someone sent you a .label file and you do not have DYMO Connect installed? Open it here. The label is parsed and redrawn in your browser at accurate proportions, with real barcodes, no install and no account.',
     steps: ['Click Upload .label / .xml and choose the file, or paste its XML.', 'Click Parse XML to render the label preview.', 'Inspect text, barcodes, size and warnings.', 'Export PNG or PDF, or download the XML.'],
-    faqs: [['Do I need DYMO Connect?', 'No, DesktopLabel and legacy files parse directly in your browser.'], ['What about unsupported elements?', 'They are listed in warnings and shown as placeholders.'], ['Is it safe with personal data?', 'Files never leave your browser. Close the tab and data is gone.'], ['Legacy files supported?', 'Yes, DieCutLabel and ContinuousLabel from DYMO Label Software v7 and v8.']] },
+    faqs: [["How do I open a .label file?", "Upload the file here or paste its XML, then click Parse XML. The label is redrawn in your browser at accurate proportions."], ["Do I need DYMO Connect to view a .label file?", "No. DYMO Connect .dymo files and legacy .label files parse directly in your browser, with no install."], ["What program opens .label files?", "DYMO Connect and the older DYMO Label Software open them on desktop. This free viewer opens them online without installing either."], ["What if the file has elements the viewer cannot draw?", "They are listed in the warnings panel and shown as placeholders at their real position instead of failing or being silently dropped."], ["Is it safe to open a label with personal data here?", "Yes. The file never leaves your browser. Close the tab and the data is gone."], ["Are legacy DYMO Label Software files supported?", "Yes. DieCutLabel and ContinuousLabel files from DYMO Label Software v7 and v8 are supported, with twips geometry converted to inches."]] },
   { slug: 'dymo-label-editor', label: 'DYMO Label Editor', h1: 'Edit DYMO label XML online — export PNG, PDF or XML',
     intro: 'Edit a DYMO label without DYMO Connect. Change text and barcode values, drag objects, fine-tune position and size in inches, then export PNG, a true-size PDF, or the edited XML.',
     steps: ['Upload or paste your .label XML, or load the sample.', 'Click Parse XML, then click any object to select it.', 'Edit text or barcode value, drag to move, adjust size in inches.', 'Export PNG or PDF, or copy and download the edited XML.'],
-    faqs: [['Can I change the barcode value?', 'Yes, select the barcode and edit its data; it regenerates instantly.'], ['Can I download the edited file?', 'Yes, copy or download edited XML. Legacy files export as DesktopLabel XML.'], ['Does editing upload my file?', 'No, all editing is local in your browser.'], ['Precise positioning?', 'Drag objects or set position and size numerically in inches.']] },
+    faqs: [["How do I edit a DYMO label without DYMO Connect?", "Upload or paste the .label or .dymo XML, click Parse XML, then click any object to edit it in your browser."], ["Can I change the barcode value?", "Yes. Select the barcode, edit its data, and the barcode regenerates instantly from the new value."], ["Can I download the edited label file?", "Yes. Copy or download the edited XML. Legacy files export converted to DYMO Connect DesktopLabel XML."], ["Can I move and resize objects precisely?", "Yes. Drag objects, or set position and size numerically in inches in the inspector."], ["Does editing upload my file?", "No. All editing happens locally in your browser; nothing is sent to a server."], ["Can I export the edited label as PDF or PNG?", "Yes. Export a PNG image or a PDF at the label true physical size after editing."]] },
 ];
 function currentPage(): PageInfo {
   const path = window.location.pathname;
@@ -350,11 +350,11 @@ export default function App() {
             <button onClick={handleSample}>Load Sample</button>
             <button onClick={handlePaste}>Paste</button>
             <button onClick={handleClear}>Clear</button>
-            <button onClick={() => fileRef.current?.click()}>Upload .label / .xml</button>
+            <button onClick={() => fileRef.current?.click()}>Upload .label / .dymo / .xml</button>
             <input
               ref={fileRef}
               type="file"
-              accept=".label,.xml,text/xml"
+              accept=".label,.dymo,.xml,text/xml"
               hidden
               onChange={(e) => {
                 const f = e.target.files?.[0];
@@ -499,7 +499,7 @@ export default function App() {
 
         <h2>Open and view .label files without DYMO software</h2>
         <ol>
-          <li>Click <strong>Upload .label / .xml</strong>, paste your XML, or load the built-in sample.</li>
+          <li>Click <strong>Upload .label / .dymo / .xml</strong>, paste your XML, or load the built-in sample.</li>
           <li>Click <strong>Parse XML</strong> — the label is redrawn on the right, white on a grey canvas.</li>
           <li>Click any object to edit its text or barcode value, drag it to move it, or fine-tune its position and size in inches.</li>
           <li>Zoom, fit to screen, or switch to the 1:1 pixel-accurate view to check the layout.</li>
@@ -554,6 +554,28 @@ export default function App() {
           </div>
         </div>
 
+        <h2>Why not use an upload converter?</h2>
+        <p>
+          Most online label converters upload your file to their server and stamp a watermark on
+          free results. This tool is different in ways that matter for real labels:
+        </p>
+        <ul>
+          <li><strong>No upload:</strong> parsing, editing and export run in your browser, so label data stays on your device.</li>
+          <li><strong>No watermark, no account:</strong> PNG and PDF exports are clean and free.</li>
+          <li><strong>Edit before you export:</strong> fix text or a barcode value first instead of converting a wrong label.</li>
+          <li><strong>True physical size:</strong> the PDF page matches the label size in inches for a real print test.</li>
+          <li><strong>Both DYMO generations:</strong> DYMO Connect <code>.dymo</code> and legacy <code>.label</code> files open in the same tool.</li>
+          <li><strong>Honest warnings:</strong> elements the viewer cannot draw are listed, not silently dropped.</li>
+        </ul>
+        <h2>About this tool</h2>
+        <p>
+          Built and maintained by Abdul Rehman as a free, independent utility for people who receive
+          DYMO label files but do not have DYMO software installed. Background on the printer family
+          is on <a href="https://en.wikipedia.org/wiki/DYMO" rel="nofollow noopener" target="_blank">Wikipedia: DYMO</a>.
+        </p>
+        <img src={import.meta.env.BASE_URL + 'og-image.png'} width={1200} height={630} loading="lazy"
+          alt="DYMO Label XML Viewer previewing a DYMO .label file with a real barcode in the browser"
+          title="DYMO Label XML Viewer — view .label files online" style={{ maxWidth: '100%', height: 'auto', borderRadius: 8 }} />
         <PageFooter page={page} />
         <p className="disclaimer">
           This is an independent, unofficial tool. It is not affiliated with, endorsed by, or
