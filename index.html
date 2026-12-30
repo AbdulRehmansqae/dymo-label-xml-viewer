@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DYMO Label XML Viewer | Free DYMO Label Viewer — View .label Files Online</title>
-    <meta name="description" content="DYMO Label XML Viewer is a free DYMO label viewer: view .label files online in your browser without DYMO software. This DYMO XML viewer opens both DYMO Connect DesktopLabel XML and legacy DYMO Label Software (DieCutLabel) files for LabelWriter and LabelManager printers, draws real Code 128 & Code 39 barcodes, and exports PNG & PDF at true label size. Files are processed locally — nothing is uploaded." />
+    <title>DYMO Label Viewer — View .label Files Online Free</title>
+    <meta name="description" content="View and edit DYMO .label files online free. No DYMO software, no upload, real barcodes, export PNG or true-size PDF." />
     <meta name="keywords" content="DYMO label viewer, DYMO XML viewer, .label file viewer, view .label files online, DesktopLabel XML, DieCutLabel, DYMO LabelWriter, DYMO LabelManager, view DYMO label online, DYMO barcode label, Code 128, Code 39, DYMO label editor, DYMO PNG PDF export" />
     <meta name="google-site-verification" content="ELG6Lr2yjXF9ALbfWI4Xq1Wcn_wepf52YAMvDJoxb0Q" />
     <!-- Google Analytics -->
@@ -24,18 +24,19 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DYMO Label XML Viewer" />
-    <meta property="og:title" content="DYMO Label XML Viewer | Free DYMO Label Viewer — View .label Files Online" />
-    <meta property="og:description" content="View .label files online in your browser — DYMO Connect DesktopLabel and legacy DieCutLabel files for LabelWriter printers. Real Code 128 & Code 39 barcodes, PNG & PDF export, 100% private — files never leave your device." />
+    <meta property="og:title" content="DYMO Label Viewer — View .label Files Online Free" />
+    <meta property="og:description" content="View and edit DYMO .label files online free. No DYMO software, no upload, real barcodes, export PNG or true-size PDF." />
     <meta property="og:url" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:image" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="DYMO Label XML Viewer previewing a DYMO .label file with a real barcode in the browser" />
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/og-image.png" />
-    <meta name="twitter:title" content="DYMO Label XML Viewer | Free DYMO Label Viewer — View .label Files Online" />
-    <meta name="twitter:description" content="Free browser tool to view .label files online: DYMO Connect DesktopLabel and legacy DieCutLabel XML with real Code 128 / Code 39 barcodes. No upload — files are processed locally." />
+    <meta name="twitter:title" content="DYMO Label Viewer — View .label Files Online Free" />
+    <meta name="twitter:description" content="View and edit DYMO .label files online free. No DYMO software, no upload, real barcodes, export PNG or true-size PDF." />
     <!-- Structured data -->
     <script type="application/ld+json">
     {
@@ -43,7 +44,7 @@
       "@type": "WebApplication",
       "name": "DYMO Label XML Viewer",
       "url": "https://abdulrehmansqae.github.io/dymo-label-xml-viewer/",
-      "description": "Free online DYMO label viewer and editor: view .label files online in the browser. Parses both DYMO Connect DesktopLabel XML and legacy DYMO Label Software DieCutLabel XML for LabelWriter printers, renders text and real Code 128 / Code 39 barcodes at accurate proportions, and exports PNG and PDF at true label size.",
+      "description": "View and edit DYMO .label files online free. No DYMO software, no upload, real barcodes, export PNG or true-size PDF.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Any (web browser)",
       "browserRequirements": "Requires a modern web browser with JavaScript enabled",
@@ -68,40 +69,96 @@
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Can I open a DYMO .label file without DYMO software?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Upload the .label file or paste its XML into the DYMO Label XML Viewer and it is parsed and previewed in your browser — no DYMO Connect installation and no account needed." }
-        },
-        {
-          "@type": "Question",
-          "name": "Which DYMO files are supported?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Both DYMO file families: DYMO Connect files (a DesktopLabel document) and older DYMO Label Software v7/v8 files (DieCutLabel and ContinuousLabel, with ObjectInfo, Bounds and StyledText), used by LabelWriter 4xx and 5-series, LabelWriter Duo and Twin Turbo, LabelWriter Wireless, and LabelManager printers. Elements the viewer cannot draw are listed in a warnings panel and shown as placeholders instead of failing." }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does Labelary reject my DYMO file?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Labelary renders Zebra ZPL (files starting with ^XA). DYMO labels are a completely different XML format, which is what this DYMO XML viewer is built for." }
-        },
-        {
-          "@type": "Question",
-          "name": "Are the barcodes real and scannable?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes — barcodes are generated from the actual data in your file with JsBarcode: Code128Auto becomes a genuine Code 128, Code39 a genuine Code 39, and EAN, UPC, ITF, Codabar, MSI and pharmacode are mapped explicitly. A format that cannot be encoded in the browser is reported with a clear warning instead of being silently substituted." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my label data uploaded to a server?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Everything runs locally in your browser. Label files — including any names, dates or accession barcodes on them — are never uploaded. Close the tab and the data is gone." }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I print from here?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Export a PDF at the label's exact physical size and print that as a test, or download the edited XML and open it in DYMO Connect for final printing on your LabelWriter." }
-        }
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "Can I open a DYMO .label file without DYMO software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Upload the .label or .dymo file, or paste its XML, and it is parsed and previewed in your browser. No DYMO Connect install and no account needed."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What is a .label file?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "A .label file is an XML label design saved by DYMO software. It describes the label size and the text, barcodes and positions on the label."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What is the difference between .label and .dymo files?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Older DYMO Label Software saves .label files; DYMO Connect saves .dymo files. Both hold the same kind of XML label design, and this viewer opens both."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Which DYMO printers are these files for?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "LabelWriter 4xx and 5-series, LabelWriter Duo and Twin Turbo, LabelWriter Wireless, and LabelManager label makers."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Are the barcodes real and scannable?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Barcodes are generated from the actual data in your file: Code 128, Code 39, EAN, UPC, ITF, Codabar, MSI and pharmacode."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Is my label data uploaded to a server?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. Everything runs locally in your browser, so names, dates or accession barcodes on labels are never uploaded."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I print the label from here?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Export a PDF at the label exact physical size and print it as a test, or download the edited XML and open it in DYMO Connect for final printing."
+                      }
+                }
+          ]
+    }
+    </script>
+      <script type="application/ld+json">
+    {
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          "name": "View a DYMO .label file online without DYMO software",
+          "description": "Upload or paste a DYMO .label or .dymo file, parse it in your browser, edit if needed, and export PNG, PDF or XML.",
+          "step": [
+                {
+                      "@type": "HowToStep",
+                      "position": 1,
+                      "text": "Upload your .label, .dymo or .xml file, paste the XML, or load the built-in sample."
+                },
+                {
+                      "@type": "HowToStep",
+                      "position": 2,
+                      "text": "Click Parse XML to render the label preview with real barcodes."
+                },
+                {
+                      "@type": "HowToStep",
+                      "position": 3,
+                      "text": "Edit text or barcode values and drag objects if needed."
+                },
+                {
+                      "@type": "HowToStep",
+                      "position": 4,
+                      "text": "Export PNG, a PDF at true label size, or download the edited XML."
+                }
+          ]
     }
     </script>
   </head>
