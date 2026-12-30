@@ -708,8 +708,8 @@ console.log('\n== universal compatibility (stock table, shapes, images, counters
   // --- SEO pack: FAQ schema + tightened title + H2s ---
   const indexHtml = readFileSync(join(root, 'index.html'), 'utf8');
   check('index.html has FAQPage JSON-LD', indexHtml.includes('"@type": "FAQPage"'));
-  check('index.html title leads with DYMO Label XML Viewer',
-    /<title>DYMO Label XML Viewer/.test(indexHtml));
+  check('index.html title leads with DYMO Label Viewer and is 60 chars or less',
+    /<title>DYMO Label Viewer/.test(indexHtml) && (/<title>([^<]*)<\/title>/.exec(indexHtml)?.[1].length ?? 99) <= 60);
   check('index.html google verification placeholder present (commented)',
     indexHtml.includes('google-site-verification'));
   check('App has the SEO H2s',
