@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DYMO Label Editor Online — Edit .label XML, Export PNG, PDF and XML</title>
-    <meta name="description" content="Edit DYMO label XML online free. Change text and barcode values, drag objects, resize in inches, then export PNG, PDF at true size, or download edited XML. No upload." />
+    <title>DYMO Label Editor — Edit .label XML Online Free</title>
+    <meta name="description" content="Edit DYMO .label XML online free. Change text and barcodes, drag objects, export PNG, true-size PDF or edited XML. No upload." />
     <meta name="keywords" content="DYMO label editor, edit .label file online, edit DYMO XML, DesktopLabel editor, DYMO barcode editor" />
     <meta name="google-site-verification" content="ELG6Lr2yjXF9ALbfWI4Xq1Wcn_wepf52YAMvDJoxb0Q" />
     <!-- Google Analytics -->
@@ -24,18 +24,19 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DYMO Label XML Viewer" />
-    <meta property="og:title" content="DYMO Label Editor Online — Edit .label XML, Export PNG, PDF and XML" />
-    <meta property="og:description" content="Edit DYMO label XML online free. Change text and barcode values, drag objects, resize in inches, then export PNG, PDF at true size, or download edited XML. No upload." />
+    <meta property="og:title" content="DYMO Label Editor — Edit .label XML Online Free" />
+    <meta property="og:description" content="Edit DYMO .label XML online free. Change text and barcodes, drag objects, export PNG, true-size PDF or edited XML. No upload." />
     <meta property="og:url" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/dymo-label-editor/" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:image" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="DYMO Label XML Viewer previewing a DYMO .label file with a real barcode in the browser" />
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://abdulrehmansqae.github.io/dymo-label-xml-viewer/og-image.png" />
-    <meta name="twitter:title" content="DYMO Label Editor Online — Edit .label XML, Export PNG, PDF and XML" />
-    <meta name="twitter:description" content="Edit DYMO label XML online free. Change text and barcode values, drag objects, resize in inches, then export PNG, PDF at true size, or download edited XML. No upload." />
+    <meta name="twitter:title" content="DYMO Label Editor — Edit .label XML Online Free" />
+    <meta name="twitter:description" content="Edit DYMO .label XML online free. Change text and barcodes, drag objects, export PNG, true-size PDF or edited XML. No upload." />
     <!-- Structured data -->
     <script type="application/ld+json">
     {
@@ -43,7 +44,7 @@
       "@type": "WebApplication",
       "name": "DYMO Label Editor Online",
       "url": "https://abdulrehmansqae.github.io/dymo-label-xml-viewer/dymo-label-editor/",
-      "description": "Edit DYMO label XML online free. Change text and barcode values, drag objects, resize in inches, then export PNG, PDF at true size, or download edited XML. No upload.",
+      "description": "Edit DYMO .label XML online free. Change text and barcodes, drag objects, export PNG, true-size PDF or edited XML. No upload.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Any (web browser)",
       "browserRequirements": "Requires a modern web browser with JavaScript enabled",
@@ -64,42 +65,58 @@
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Can I change the barcode value?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Select the barcode object and edit its data. The barcode is regenerated from the new value, Code 128, Code 39 and other mapped formats."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I download the edited label file?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Copy or download the edited XML. Legacy files export converted to DYMO Connect DesktopLabel XML, with a clear note about omitted unsupported objects."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does editing upload my file?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. All editing and exporting happens locally in your browser."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I move and resize objects precisely?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Drag objects on the preview or set position and size numerically in inches in the inspector."
-          }
-        }
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "How do I edit a DYMO label without DYMO Connect?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Upload or paste the .label or .dymo XML, click Parse XML, then click any object to edit it in your browser."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I change the barcode value?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Select the barcode, edit its data, and the barcode regenerates instantly from the new value."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I download the edited label file?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Copy or download the edited XML. Legacy files export converted to DYMO Connect DesktopLabel XML."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I move and resize objects precisely?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Drag objects, or set position and size numerically in inches in the inspector."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Does editing upload my file?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. All editing happens locally in your browser; nothing is sent to a server."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I export the edited label as PDF or PNG?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Export a PNG image or a PDF at the label true physical size after editing."
+                      }
+                }
+          ]
     }
     </script>
     <script type="application/ld+json">
